@@ -10,7 +10,7 @@ permissions:
 jobs:
   dependabot:
     if: github.event.pull_request.user.login == 'dependabot[bot]'
-    runs-on: ubuntu-22.04
+    runs-on: k8
     steps:
       - name: Dependabot metadata
         id: meta
