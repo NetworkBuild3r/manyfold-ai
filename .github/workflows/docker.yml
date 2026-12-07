@@ -29,7 +29,7 @@ jobs:
         # main image first.
         variant:
           - manyfold
-    runs-on: ubuntu-latest
+    runs-on: k8-build
     permissions:
       contents: read
       packages: write
@@ -80,7 +80,7 @@ jobs:
   smoke-test:
     if: github.triggering_actor != 'allcontributors[bot]' && github.event_name != 'pull_request'
     needs: build
-    runs-on: ubuntu-latest
+    runs-on: k8-build
     steps:
       - name: Smoke test
         run: |
